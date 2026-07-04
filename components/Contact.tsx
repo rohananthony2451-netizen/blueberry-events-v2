@@ -27,8 +27,7 @@ export default function Contact() {
 </a>
 
           <p>
-            📍 GTB Tower, 1st Floor 105,
-            Govindpuri, City Center,
+            📍 Gayatri Apartment Govindpuri Patel Nagar 2nd floor 201 City Center,
             Gwalior (MP)
           </p>
 

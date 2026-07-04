@@ -7,21 +7,21 @@ export default function Stats() {
 
           <div>
             <h2 className="text-6xl font-bold text-[#D4AF37]">
-              250+
+              1k+
             </h2>
             <p>Events Managed</p>
           </div>
 
           <div>
             <h2 className="text-6xl font-bold text-[#D4AF37]">
-              100+
+              1k+
             </h2>
             <p>Happy Clients</p>
           </div>
 
           <div>
             <h2 className="text-6xl font-bold text-[#D4AF37]">
-              5+
+              20+
             </h2>
             <p>Years Experience</p>
           </div>
